@@ -1,5 +1,5 @@
 {
-    "name": "medmen/seed-bundle",
+    "name": "evotodi/seed-bundle",
     "description": "Seeder for Symfony 7/8",
     "type": "symfony-bundle",
     "license": "MIT",
